@@ -1,10 +1,18 @@
-const {
+// const {
+//   capitalize,
+//   reverseString,
+//   calculator,
+//   caesarCipher,
+//   analyzeArray,
+// } = require("./randomStuff.js");
+
+import {
   capitalize,
   reverseString,
   calculator,
   caesarCipher,
   analyzeArray,
-} = require("./randomStuff.js");
+} from "./randomStuff";
 
 describe("Random Stuff", () => {
   test("Capitalize function returns capitalized string", () => {
